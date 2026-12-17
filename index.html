@@ -1,0 +1,317 @@
+<!-- ==========================================
+     index.html - Landing Page Principal PodoCore
+     ========================================== -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PodoCore - Software de Gestión Podológica y Agendamiento Digital</title>
+  <meta name="description" content="Plataforma SaaS de gestión podológica para podólogos independientes. Agenda 24/7, fichas clínicas digitales, abonos con link de Mercado Pago y recordatorios por WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">PodoCore</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Inicio</a>
+        <a href="servicios.html" class="nav-link">Funcionalidades</a>
+        <a href="contacto.html" class="nav-link">Contacto & Demo</a>
+        <!-- BOTÓN DE ACCESO A FACTURACIÓN -->
+        <a href="facturacion.html" class="btn btn-secondary" style="font-size: 0.8rem; padding: 8px 14px;">Activar Plan</a>
+        <a href="contacto.html" class="btn btn-primary nav-cta">Solicitar Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge badge-accent">Plataforma Digital Especializada</span>
+        <h1>Ordena tu consulta podológica y reduce las inasistencias sin avisar</h1>
+        <p class="hero-subtitle">
+          Agendamiento 24/7, fichas clínicas podológicas digitales, abonos de reserva mediante link de Mercado Pago y recordatorios directos por WhatsApp. Diseñado exclusivamente para podólogos independientes y clínicas podológicas.
+        </p>
+        <div class="hero-actions">
+          <a href="contacto.html" class="btn btn-primary btn-large">Probar PodoCore Ahora &rarr;</a>
+          <a href="servicios.html" class="btn btn-secondary btn-large">Ver Módulos</a>
+        </div>
+        <div class="hero-highlights">
+          <span>✓ Plan Esencial Unipersonal</span>
+          <span>✓ Sin Contratos Forzados</span>
+          <span>✓ Configuración Rápida</span>
+        </div>
+      </div>
+
+      <div class="hero-preview">
+        <div class="window-mockup">
+          <div class="window-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="window-title">PodoCore — Control de Agenda y Ficha Clínica</span>
+          </div>
+          <div class="window-body">
+            <div class="dashboard-preview-card">
+              <div class="card-metric">
+                <p class="metric-label">Citas Confirmadas Hoy</p>
+                <p class="metric-value">4 <span class="metric-sub">/ 6 agendadas</span></p>
+              </div>
+              <div class="card-metric border-left">
+                <p class="metric-label">Abonos (Link Mercado Pago)</p>
+                <p class="metric-value">$30.000 CLP</p>
+              </div>
+            </div>
+
+            <div class="appt-preview-list">
+              <div class="appt-item confirmed">
+                <span class="appt-time">09:00</span>
+                <div class="appt-info">
+                  <strong>María Fernández</strong>
+                  <small>Onicocriptosis bilateral — Sesión #3</small>
+                </div>
+                <span class="badge badge-success">Confirmada</span>
+              </div>
+              <div class="appt-item pending">
+                <span class="appt-time">10:30</span>
+                <div class="appt-info">
+                  <strong>Jorge Loyola</strong>
+                  <small>Heloma interdigital — Reconfirmar tras abono</small>
+                </div>
+                <span class="badge badge-warning">Pendiente</span>
+              </div>
+              <div class="appt-item pending">
+                <span class="appt-time">12:00</span>
+                <div class="appt-info">
+                  <strong>Camila Toledo</strong>
+                  <small>Evaluación podológica inicial</small>
+                </div>
+                <span class="badge badge-warning">Pendiente</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>4 Pilares diseñados específicamente para el podólogo independiente</h2>
+        <p>Todo lo que necesitas para operar tu negocio con rigor profesional.</p>
+      </div>
+
+      <div class="pilares-grid">
+        <div class="pilar-card">
+          <div class="pilar-icon">📅</div>
+          <h3>Agenda & Horarios Base</h3>
+          <p>Configura tus jornadas laborales por días y bloques de atención. Las horas fuera de horario quedan bloqueadas por defecto.</p>
+          <a href="servicios.html#agenda" class="pilar-link">Ver módulo de agenda &rarr;</a>
+        </div>
+
+        <div class="pilar-card">
+          <div class="pilar-icon">🩺</div>
+          <h3>Ficha Podológica Digital</h3>
+          <p>Marca antecedentes, patologías específicas, tratamientos aplicados por sesión y nivel de mejora clínica del paciente.</p>
+          <a href="servicios.html#fichas" class="pilar-link">Ver ficha podológica &rarr;</a>
+        </div>
+
+        <div class="pilar-card">
+          <div class="pilar-icon">💳</div>
+          <h3>Abonos con Link de Mercado Pago</h3>
+          <p>Solicita un abono con tu link de cobro de Mercado Pago. Una vez abonado, el paciente debe volver a confirmar su cita.</p>
+          <a href="servicios.html#abonos" class="pilar-link">Ver sistema de abonos &rarr;</a>
+        </div>
+
+        <div class="pilar-card">
+          <div class="pilar-icon">📲</div>
+          <h3>Recordatorios por WhatsApp</h3>
+          <p>Envía mensajes de recordatorio o confirmación en un clic cargando la dirección, hora y datos de la cita.</p>
+          <a href="servicios.html#whatsapp" class="pilar-link">Ver recordatorios &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN COMPARATIVA DE DOLOR (SIN VS CON PODOCORE) -->
+  <section class="section comparison-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>¿Cómo estás gestionando tu día a día podológico?</h2>
+        <p>Compara el caos del método tradicional frente al orden que logras con PodoCore.</p>
+      </div>
+
+      <div class="comparison-grid">
+        <div class="comparison-card card-before">
+          <div class="card-header-badge badge-danger-soft">❌ Sin PodoCore (Método Tradicional)</div>
+          <h3>El caos diario en el box</h3>
+          <ul class="comparison-list">
+            <li>
+              <strong>Pérdida de tiempo por WhatsApp:</strong> Horas respondiendo chats entre cada atención para acordar horarios disponibles.
+            </li>
+            <li>
+              <strong>Inasistencias y minutos perdidos:</strong> Pacientes que agendan pero no se presentan y no avisan, dejándote sin ingresos en esa hora.
+            </li>
+            <li>
+              <strong>Fichas en papel o cuadernos:</strong> Historiales perdidos, cuadernos traspapelados o registros ilegibles de patologías previas.
+            </li>
+            <li>
+              <strong>Cero control de abono previo:</strong> Sin forma simple de pedir un abono de reserva antes de que el paciente confirme su hora.
+            </li>
+            <li>
+              <strong>Mensajes repetitivos:</strong> Recordatorios redactados a mano uno por uno cada noche.
+            </li>
+          </ul>
+        </div>
+
+        <div class="comparison-card card-after">
+          <div class="card-header-badge badge-success-soft">✔ Con PodoCore (Plan Esencial)</div>
+          <h3>Tu práctica podológica en orden</h3>
+          <ul class="comparison-list">
+            <li>
+              <strong>Agenda inteligente 24/7:</strong> Tus pacientes eligen horas según tus horarios y bloques establecidos en el sistema.
+            </li>
+            <li>
+              <strong>Abonos con link de Mercado Pago:</strong> Solicitas el abono mediante tu link de cobro y el paciente vuelve a confirmar la cita una vez realizado el pago.
+            </li>
+            <li>
+              <strong>Estados claros de cita:</strong> Visualiza tus horas en estado <strong>Pendiente</strong> o <strong>Confirmada</strong> de forma simple y directa.
+            </li>
+            <li>
+              <strong>Ficha clínica digital podológica:</strong> Checklist con afecciones (onicocriptosis, helomas, dermatomicosis) y evolución guardada.
+            </li>
+            <li>
+              <strong>Recordatorios por WhatsApp en 1 clic:</strong> Botón directo con mensaje preconfigurado con datos de la cita y lugar de atención.
+            </li>
+            <li>
+              <strong>Resumen y PDF al instante:</strong> Descarga la ficha podológica del paciente en PDF con formato profesional.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO RÁPIDO DE CONTACTO Y DEMO -->
+  <section class="section">
+    <div class="container form-section-grid">
+      <div class="form-section-info">
+        <span class="badge badge-accent">Plan Esencial Unipersonal</span>
+        <h2>Comienza a profesionalizar tu consulta hoy</h2>
+        <p>Solicita tu demostración guiada y descubre cómo PodoCore se adapta a tu flujo de trabajo en gabinete o a domicilio.</p>
+        
+        <div class="info-checklist">
+          <div class="check-item">
+            <span class="check-icon">✓</span>
+            <div>
+              <strong>Configuración adaptada a tu agenda</strong>
+              <p>Te mostramos cómo ingresar tus horarios de atención en menos de 10 minutos.</p>
+            </div>
+          </div>
+          <div class="check-item">
+            <span class="check-icon">✓</span>
+            <div>
+              <strong>Sin costos ocultos ni compromisos</strong>
+              <p>Plataforma lista para utilizar con tu propio link de cobro de Mercado Pago.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Solicitar Demostración de PodoCore</h3>
+        <p class="form-subtitle">Completa el formulario y te contactaremos a la brevedad.</p>
+
+        <form id="heroDemoForm" action="https://formspree.io/f/xbldpqqv" method="POST" class="form-stack">
+          <div class="form-group">
+            <label for="fullName">Nombre Completo *</label>
+            <input type="text" id="fullName" name="nombre" placeholder="Ej. Dra. Camila Rojas" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo Electrónico *</label>
+            <input type="email" id="email" name="email" placeholder="tu@ejemplo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Teléfono / WhatsApp *</label>
+            <input type="tel" id="phone" name="telefono" placeholder="+56 9 1234 5678" required>
+          </div>
+
+          <div class="form-group">
+            <label for="modality">Modalidad de Atención</label>
+            <select id="modality" name="modalidad">
+              <option value="Box Clínico / Consulta">Box Clínico / Consulta Fija</option>
+              <option value="Atención a Domicilio">Atención Podológica a Domicilio</option>
+              <option value="Ambas Modalidades">Ambas Modalidades</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Solicitar Acceso a Demo &rarr;</button>
+          <div id="formStatusHero" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="nav-brand">
+          <span class="brand-dot"></span>
+          <span class="brand-name">PodoCore</span>
+        </div>
+        <p class="footer-text">
+          Sistema de gestión clínica y agendamiento inteligente desarrollado para podólogos independientes y clínicas unipersonales.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Funcionalidades</a></li>
+          <li><a href="contacto.html">Solicitar Demo</a></li>
+          <li><a href="facturacion.html" style="color: var(--primary-light);">Activar Cuenta / Suscripción</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Módulos Claves</h4>
+        <ul>
+          <li><a href="servicios.html#agenda">Agenda & Bloqueos</a></li>
+          <li><a href="servicios.html#fichas">Ficha Clínica Digital</a></li>
+          <li><a href="servicios.html#abonos">Abonos Mercado Pago</a></li>
+          <li><a href="servicios.html#whatsapp">Recordatorios WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container copyright-bar">
+        <p>&copy; 2026 PodoCore. Todos los derechos reservados.</p>
+        <p class="footer-note">Diseñado para la atención podológica profesional.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!-- ==========================================
+     servicios.html - Funcionalidades PodoCore
+     ========================================== -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funcionalidades y Módulos — PodoCore</title>
+  <meta name="description" content="Conoce todas las funcionalidades reales de PodoCore: Ficha podológica, agenda 24/7, abonos preventivos con link de Mercado Pago y recordatorios por WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">PodoCore</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="servicios.html" class="nav-link active">Funcionalidades</a>
+        <a href="contacto.html" class="nav-link">Contacto & Demo</a>
+        <a href="facturacion.html" class="btn btn-secondary" style="font-size: 0.8rem; padding: 8px 14px;">Activar Plan</a>
+        <a href="contacto.html" class="btn btn-primary nav-cta">Solicitar Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header bg-light" style="padding: 60px 0 40px 0;">
+    <div class="container text-center">
+      <h1 style="font-size: 2.2rem; font-weight: 800; margin: 12px 0;">Herramientas creadas exclusivamente para Podología</h1>
+      <p class="header-subtitle" style="color: var(--text-muted); max-width: 650px; margin: 0 auto;">
+        Sin funciones innecesarias de otros rubros médicos. Cada módulo responde a las necesidades reales de una consulta o servicio podológico.
+      </p>
+    </div>
+  </section>
+
+  <!-- MÓDULO 1: AGENDA INTELIGENTE -->
+  <section id="agenda" class="section border-bottom">
+    <div class="container feature-module-grid">
+      <div class="module-text">
+        <span class="module-number">01</span>
+        <h2>Agenda 24/7 y Control de Jornadas Laborales</h2>
+        <p class="module-lead">
+          Controla tu disponibilidad por días de la semana, duración de bloques de atención e intervalos de descanso entre pacientes.
+        </p>
+        <ul class="feature-bullets">
+          <li><strong>Bloqueo automático:</strong> Toda hora fuera de tus horarios base definidos queda bloqueada para agendamiento.</li>
+          <li><strong>Vistas flexibles:</strong> Visualización por día, semana o mes para una planificación cómoda.</li>
+          <li><strong>Prevención de solapamientos:</strong> Imposibilidad de superponer citas en la misma franja de tiempo.</li>
+          <li><strong>Control de citas pasadas:</strong> Restricción de agendamiento en fechas o franjas horarias que ya transcurrieron.</li>
+        </ul>
+      </div>
+      <div class="module-visual">
+        <div class="visual-card">
+          <div class="visual-header">
+            <strong>📅 Horarios Base Configurados</strong>
+          </div>
+          <div class="schedule-mock">
+            <div class="schedule-row">
+              <span>Lunes a Viernes</span>
+              <strong>09:00 — 18:00 hrs</strong>
+            </div>
+            <div class="schedule-row highlight-row">
+              <span>Estado del Horario</span>
+              <span class="badge badge-success">Horario Activo</span>
+            </div>
+            <div class="slot-preview">
+              <span class="slot free">09:00 - Disponible</span>
+              <span class="slot taken">09:40 - Agendado (Juan Pérez)</span>
+              <span class="slot blocked">10:20 - Bloqueado (Fuera de turno)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÓDULO 2: FICHA CLINICA Y EVOLUCIÓN -->
+  <section id="fichas" class="section border-bottom bg-light">
+    <div class="container feature-module-grid reverse">
+      <div class="module-text">
+        <span class="module-number">02</span>
+        <h2>Ficha Podológica Digital y Registro Cronológico</h2>
+        <p class="module-lead">
+          Mantén el historial médico de cada paciente organizado por sesión con categorías podológicas predefinidas.
+        </p>
+        <ul class="feature-bullets">
+          <li><strong>Checklist de afecciones podológicas:</strong> Marca patologías de uñas (onicocriptosis, onicomicosis) y de piel (helomas, hiperqueratosis, verruga plantar, pie diabético).</li>
+          <li><strong>Indicaciones y tratamientos tópicos:</strong> Registro de productos con urea, queratolíticos o profilaxis de afecciones.</li>
+          <li><strong>Evolución clínica:</strong> Nivel de mejora (sin evaluar, leve, moderada, resuelta) y etapa del caso.</li>
+          <li><strong>Exportación en PDF:</strong> Descarga la ficha podológica limpia y lista para el uso clínico.</li>
+        </ul>
+      </div>
+      <div class="module-visual">
+        <div class="visual-card">
+          <div class="visual-header">
+            <strong>📋 Registro de Sesión Podológica</strong>
+          </div>
+          <div class="clinical-mock">
+            <div class="clinical-section">
+              <label>Afecciones Detectadas:</label>
+              <div class="tag-cloud">
+                <span class="tag tag-blue">Onicocriptosis</span>
+                <span class="tag tag-blue">Heloma Interdigital</span>
+                <span class="tag tag-green">Pie Diabético</span>
+              </div>
+            </div>
+            <div class="clinical-section">
+              <label>Indicación de Tratamiento:</label>
+              <p class="mock-text">Aseo quirúrgico podológico + curación plana. Aplicar antiséptico diario.</p>
+            </div>
+            <div class="clinical-section flex-between">
+              <div>
+                <small style="color:var(--text-muted);">Mejora:</small>
+                <span class="badge badge-success">Moderada</span>
+              </div>
+              <div>
+                <small style="color:var(--text-muted);">Etapa:</small>
+                <span class="badge badge-info">En Tratamiento</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÓDULO 3: ABONOS MERCADO PAGO -->
+  <section id="abonos" class="section border-bottom">
+    <div class="container feature-module-grid">
+      <div class="module-text">
+        <span class="module-number">03</span>
+        <h2>Sistema de Abonos con Link de Mercado Pago</h2>
+        <p class="module-lead">
+          Solicita un abono preventivo mediante tu propio link de Mercado Pago y pide al paciente que vuelva a confirmar su cita una vez realizado el pago.
+        </p>
+        <ul class="feature-bullets">
+          <li><strong>Monto configurable:</strong> Activa el requerimiento de abono y define el monto a solicitar (ej. $5.000 CLP).</li>
+          <li><strong>Link de cobro de Mercado Pago:</strong> Funciona con tu propio link oficial de pago de Mercado Pago (sin pasarela integrada ni cobro automático).</li>
+          <li><strong>Reconfirmación tras el abono:</strong> Una vez que el paciente realiza el abono en Mercado Pago, debe volver a confirmar la cita para dejarla cerrada.</li>
+          <li><strong>Estados simples y claros:</strong> En la agenda, las citas se gestionan únicamente como <strong>Pendiente</strong> o <strong>Confirmada</strong>.</li>
+        </ul>
+      </div>
+      <div class="module-visual">
+        <div class="visual-card">
+          <div class="visual-header">
+            <strong>💳 Configuración de Abono con Link de Mercado Pago</strong>
+          </div>
+          <div class="payment-mock">
+            <div class="form-group-mock">
+              <span>Requiere abono:</span>
+              <strong style="color: var(--accent-emerald);">✔ Activado</strong>
+            </div>
+            <div class="form-group-mock">
+              <span>Monto del Abono:</span>
+              <strong>$5.000 CLP</strong>
+            </div>
+            <div class="form-group-mock">
+              <span>Link de Pago Mercado Pago:</span>
+              <code class="code-link">https://mpago.la/podo-reserva</code>
+            </div>
+            <div class="form-group-mock">
+              <span>Paso posterior al pago:</span>
+              <strong>Paciente vuelve a confirmar cita</strong>
+            </div>
+            <div class="payment-badge-status">
+              <span>Estados disponibles:</span>
+              <div style="display: flex; gap: 6px;">
+                <span class="badge badge-warning">Pendiente</span>
+                <span class="badge badge-success">Confirmada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÓDULO 4: WHATSAPP DIRECTO -->
+  <section id="whatsapp" class="section bg-light">
+    <div class="container feature-module-grid reverse">
+      <div class="module-text">
+        <span class="module-number">04</span>
+        <h2>Confirmaciones y Recordatorios por WhatsApp</h2>
+        <p class="module-lead">
+          Envía la información de la cita directamente al teléfono del paciente sin redactar textos largos repetidamente.
+        </p>
+        <ul class="feature-bullets">
+          <li><strong>Mensaje auto-generado:</strong> Redacción instantánea con el nombre del paciente, fecha, hora y clínica.</li>
+          <li><strong>Apertura directa a WhatsApp Web o App:</strong> Enlace formateado <code>wa.me</code> para enviar en un solo clic.</li>
+          <li><strong>Información clara para el paciente:</strong> Todo el detalle del lugar de atención para evitar retrasos.</li>
+        </ul>
+      </div>
+      <div class="module-visual">
+        <div class="visual-card">
+          <div class="visual-header">
+            <strong>📲 Vista de Recordatorio en un Clic</strong>
+          </div>
+          <div class="whatsapp-mock">
+            <div class="chat-bubble">
+              <p>Hola <strong>María Fernández</strong>, te recordamos tu cita podológica agendada para el día <strong>Lunes 12 de Octubre a las 10:30 hrs</strong> en <strong>Centro Podológico Ñuñoa</strong>. ¡Te esperamos!</p>
+            </div>
+            <button class="btn btn-whatsapp btn-full" disabled style="opacity: 0.8; margin-top: 8px;">📲 Enviar por WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section bg-primary text-white text-center">
+    <div class="container">
+      <h2>Transforma la gestión de tu consulta podológica</h2>
+      <p class="cta-lead" style="margin: 10px 0 24px 0; opacity: 0.9;">Sin sistemas complicados. Una herramienta enfocada exactamente en lo que haces día a día.</p>
+      <a href="contacto.html" class="btn btn-white btn-large">Solicitar Demostración Ahora &rarr;</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="nav-brand">
+          <span class="brand-dot"></span>
+          <span class="brand-name">PodoCore</span>
+        </div>
+        <p class="footer-text">
+          Sistema de gestión clínica y agendamiento inteligente desarrollado para podólogos independientes y clínicas unipersonales.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Funcionalidades</a></li>
+          <li><a href="contacto.html">Solicitar Demo</a></li>
+          <li><a href="facturacion.html" style="color: var(--primary-light);">Activar Cuenta / Suscripción</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Módulos Claves</h4>
+        <ul>
+          <li><a href="servicios.html#agenda">Agenda & Bloqueos</a></li>
+          <li><a href="servicios.html#fichas">Ficha Clínica Digital</a></li>
+          <li><a href="servicios.html#abonos">Abonos Mercado Pago</a></li>
+          <li><a href="servicios.html#whatsapp">Recordatorios WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container copyright-bar">
+        <p>&copy; 2026 PodoCore. Todos los derechos reservados.</p>
+        <p class="footer-note">Diseñado para la atención podológica profesional.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/56957483440?text=Hola%20PodoCore,%20necesito%20m%C3%A1s%20informaci%C3%B3n" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     class="whatsapp-float" 
+     aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" fill="white" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
