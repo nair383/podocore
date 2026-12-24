@@ -15,6 +15,22 @@
 </head>
 <body>
 
+  <!-- BANNER SUPERIOR INTERACTIVO NAVIDEÑO -->
+  <div class="holiday-ribbon" id="holidayRibbon" role="region" aria-label="Promociones de Navidad">
+    <div class="container holiday-ribbon-inner">
+      <div class="holiday-ribbon-copy">
+        <span class="holiday-pill">Promo Navidad</span>
+        <span id="ribbonMessage">Web + PodoCore integrada a $59.990 (1 mes gratis + dominio .cl) · Cupos limitados</span>
+      </div>
+      <div class="holiday-ribbon-actions">
+        <button type="button" class="holiday-cycle-btn" id="cyclePromoBtn" aria-label="Cambiar oferta destacada">
+          Siguiente oferta
+        </button>
+        <a href="#promo-navidad" class="holiday-ribbon-link">Ver promos</a>
+      </div>
+    </div>
+  </div>
+
   <!-- NAVBAR -->
   <header class="navbar">
     <div class="nav-container">
@@ -30,6 +46,7 @@
       <nav class="nav-menu" id="navMenu">
         <a href="index.html" class="nav-link active">Inicio</a>
         <a href="servicios.html" class="nav-link">Funcionalidades</a>
+        <a href="#promo-navidad" class="nav-link holiday-nav-link">Promo Navidad</a>
         <a href="contacto.html" class="nav-link">Contacto & Demo</a>
         <!-- BOTÓN DE ACCESO A FACTURACIÓN -->
         <a href="facturacion.html" class="btn btn-secondary" style="font-size: 0.8rem; padding: 8px 14px;">Activar Plan</a>
@@ -42,13 +59,13 @@
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <span class="badge badge-accent">Plataforma Digital Especializada</span>
+        <span class="badge badge-holiday">Temporada Navideña · Cupos Limitados</span>
         <h1>Ordena tu consulta podológica y reduce las inasistencias sin avisar</h1>
         <p class="hero-subtitle">
           Agendamiento 24/7, fichas clínicas podológicas digitales, abonos de reserva mediante link de Mercado Pago y recordatorios directos por WhatsApp. Diseñado exclusivamente para podólogos independientes y clínicas podológicas.
         </p>
         <div class="hero-actions">
-          <a href="contacto.html" class="btn btn-primary btn-large">Probar PodoCore Ahora &rarr;</a>
+          <a href="#promo-navidad" class="btn btn-primary btn-large">Ver Ofertas Navideñas &rarr;</a>
           <a href="servicios.html" class="btn btn-secondary btn-large">Ver Módulos</a>
         </div>
         <div class="hero-highlights">
@@ -110,6 +127,105 @@
     </div>
   </section>
 
+  <!-- APARTADO INTERACTIVO: OFERTAS NAVIDEÑAS -->
+  <section class="section holiday-section" id="promo-navidad">
+    <div class="container">
+      <div class="holiday-hero-banner">
+        <div>
+          <h2>Digitaliza tu consulta esta Navidad</h2>
+          <p>Compara la opción con plataforma PodoCore integrada frente a los packs de página web con botón directo a WhatsApp.</p>
+        </div>
+
+        <div class="holiday-tabs" role="tablist" aria-label="Filtrar promociones navideñas">
+          <button type="button" class="holiday-tab active" data-promo-filter="all" role="tab" aria-selected="true">Todas (3)</button>
+          <button type="button" class="holiday-tab" data-promo-filter="platform" role="tab" aria-selected="false">Web + PodoCore</button>
+          <button type="button" class="holiday-tab" data-promo-filter="web" role="tab" aria-selected="false">Solo Web / Colegas</button>
+        </div>
+      </div>
+
+      <div class="holiday-cards-grid">
+        <!-- OFERTA 1: WEB + PODOCORE -->
+        <article class="holiday-card featured" data-promo-category="platform">
+          <div class="holiday-card-top">
+            <span class="holiday-tag gold">Más completa</span>
+            <span class="holiday-sku">Dominio .cl incluido</span>
+          </div>
+          <h3>Web Profesional + PodoCore</h3>
+          <div class="holiday-price">$59.990 <span>pago único</span></div>
+          <p class="holiday-desc">Diseño especializado en podología con agenda online PodoCore integrada y 1 mes gratis.</p>
+          <ul class="holiday-features">
+            <li>Dominio .cl gratis por 1 año</li>
+            <li>Agenda online 24/7 y ficha clínica</li>
+            <li>Recordatorios por WhatsApp y diseño móvil</li>
+            <li>Después del mes gratis: $9.990/mes por 6 meses (luego tarifa normal, sin amarres)</li>
+          </ul>
+          <div class="holiday-card-actions">
+            <a href="https://wa.me/56957483440?text=Hola%20PodoCore,%20quiero%20reservar%20la%20Promo%20Navidad%20Web%20%2B%20PodoCore%20de%20%2459.990."
+               target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full">
+              Pedir por WhatsApp
+            </a>
+            <button type="button" class="btn btn-secondary btn-full select-promo-btn" data-promo-name="Promo Navidad: Web + PodoCore ($59.990)">
+              Cotizar en formulario
+            </button>
+          </div>
+        </article>
+
+        <!-- OFERTA 2: 1 PÁGINA WEB -->
+        <article class="holiday-card" data-promo-category="web">
+          <div class="holiday-card-top">
+            <span class="holiday-tag green">Inicio rápido</span>
+            <span class="holiday-sku">No incluye dominio</span>
+          </div>
+          <h3>1 Página Web de Podología</h3>
+          <div class="holiday-price">$35.990 <span>pago único</span></div>
+          <p class="holiday-desc">Presencia digital clara para captar pacientes y derivar reservas directo a tu WhatsApp.</p>
+          <ul class="holiday-features">
+            <li>Diseño profesional enfocado en podología</li>
+            <li>Secciones: Servicios, Ubicación y Contacto</li>
+            <li>Botón de WhatsApp directo para agendar</li>
+            <li>100% adaptada a celular (dominio .cl opcional)</li>
+          </ul>
+          <div class="holiday-card-actions">
+            <a href="https://wa.me/56957483440?text=Hola%20PodoCore,%20quiero%20la%20Promo%20Navidad%20de%201%20P%C3%A1gina%20Web%20(%2435.990)."
+               target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full">
+              Pedir por WhatsApp
+            </a>
+            <button type="button" class="btn btn-secondary btn-full select-promo-btn" data-promo-name="Promo Navidad: 1 Página Web ($35.990)">
+              Cotizar en formulario
+            </button>
+          </div>
+        </article>
+
+        <!-- OFERTA 3: PACK 2 PÁGINAS WEB -->
+        <article class="holiday-card" data-promo-category="web">
+          <div class="holiday-card-top">
+            <span class="holiday-tag crimson">Ideal para colegas</span>
+            <span class="holiday-sku">$29.995 c/u</span>
+          </div>
+          <h3>Pack 2 Páginas Web</h3>
+          <div class="holiday-price">$59.990 <span>pago único</span></div>
+          <p class="holiday-desc">Pensado para compartir con otro podólogo o lanzar dos consultas/sucursales.</p>
+          <ul class="holiday-features">
+            <li>2 sitios web profesionales de podología</li>
+            <li>Servicios, Ubicación y Contacto en cada web</li>
+            <li>Botón de WhatsApp directo para agendar</li>
+            <li>No incluye dominio .cl (te apoyamos al registro)</li>
+          </ul>
+          <div class="holiday-card-actions">
+            <a href="https://wa.me/56957483440?text=Hola%20PodoCore,%20quiero%20el%20Pack%20Navidad%20de%202%20P%C3%A1ginas%20Web%20(%2459.990)."
+               target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full">
+              Pedir por WhatsApp
+            </a>
+            <button type="button" class="btn btn-secondary btn-full select-promo-btn" data-promo-name="Promo Navidad: Pack 2 Páginas Web ($59.990)">
+              Cotizar en formulario
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILARES -->
   <section class="section bg-light">
     <div class="container">
       <div class="section-header text-center">
@@ -214,7 +330,7 @@
       <div class="form-section-info">
         <span class="badge badge-accent">Plan Esencial Unipersonal</span>
         <h2>Comienza a profesionalizar tu consulta hoy</h2>
-        <p>Solicita tu demostración guiada y descubre cómo PodoCore se adapta a tu flujo de trabajo en gabinete o a domicilio.</p>
+        <p>Solicita tu demostración guiada o reserva una de las promociones navideñas y te contactamos por WhatsApp.</p>
         
         <div class="info-checklist">
           <div class="check-item">
@@ -235,10 +351,20 @@
       </div>
 
       <div class="form-card">
-        <h3>Solicitar Demostración de PodoCore</h3>
+        <h3>Solicitar Demostración o Promo Navidad</h3>
         <p class="form-subtitle">Completa el formulario y te contactaremos a la brevedad.</p>
 
         <form id="heroDemoForm" action="https://formspree.io/f/xbldpqqv" method="POST" class="form-stack">
+          <div class="form-group">
+            <label for="cPromo">Promoción o Servicio de Interés</label>
+            <select id="cPromo" name="promocion">
+              <option value="Demo General / Plan Esencial">Demo General / Plan Esencial</option>
+              <option value="Promo Navidad: Web + PodoCore ($59.990)">Promo Navidad: Web + PodoCore ($59.990)</option>
+              <option value="Promo Navidad: 1 Página Web ($35.990)">Promo Navidad: 1 Página Web ($35.990)</option>
+              <option value="Promo Navidad: Pack 2 Páginas Web ($59.990)">Promo Navidad: Pack 2 Páginas Web ($59.990)</option>
+            </select>
+          </div>
+
           <div class="form-group">
             <label for="fullName">Nombre Completo *</label>
             <input type="text" id="fullName" name="nombre" placeholder="Ej. Dra. Camila Rojas" required>
@@ -288,6 +414,7 @@
         <ul>
           <li><a href="index.html">Inicio</a></li>
           <li><a href="servicios.html">Funcionalidades</a></li>
+          <li><a href="#promo-navidad">Promo Navidad</a></li>
           <li><a href="contacto.html">Solicitar Demo</a></li>
           <li><a href="facturacion.html" style="color: var(--primary-light);">Activar Cuenta / Suscripción</a></li>
         </ul>
@@ -312,6 +439,15 @@
     </div>
   </footer>
 
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/56957483440?text=Hola%20PodoCore,%20necesito%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20Promo%20Navidad"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="whatsapp-float"
+     aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" fill="white" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
   <script src="script.js"></script>
 </body>
-</html>
+</html
