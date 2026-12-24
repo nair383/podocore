@@ -93,4 +93,61 @@ document.addEventListener('DOMContentLoaded', () => {
   handleFormSubmit('heroDemoForm', 'formStatusHero');
   handleFormSubmit('contactPageForm', 'formStatusContact');
 
+  // 4. BANNER INTERACTIVO Y FILTRO DE PROMO NAVIDAD
+  const ribbonMessage = document.getElementById('ribbonMessage');
+  const cyclePromoBtn = document.getElementById('cyclePromoBtn');
+  const promoMessages = [
+    'Web + PodoCore integrada a $59.990 (1 mes gratis + dominio .cl) · Cupos limitados',
+    '1 Página Web de podología a $35.990 pago único con botón directo a WhatsApp',
+    'Pack 2 Páginas Web para colegas a $59.990 ($29.995 c/u) · Cupos limitados'
+  ];
+  let promoIndex = 0;
+
+  if (ribbonMessage && cyclePromoBtn) {
+    cyclePromoBtn.addEventListener('click', () => {
+      promoIndex = (promoIndex + 1) % promoMessages.length;
+      ribbonMessage.textContent = promoMessages[promoIndex];
+    });
+  }
+
+  const tabs = document.querySelectorAll('.holiday-tab');
+  const cards = document.querySelectorAll('.holiday-card');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const filter = tab.dataset.promoFilter;
+
+      tabs.forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected', 'true');
+
+      cards.forEach(card => {
+        const category = card.dataset.promoCategory;
+        const show = filter === 'all' || category === filter;
+        card.classList.toggle('is-hidden', !show);
+      });
+    });
+  });
+
+  const promoSelect = document.getElementById('cPromo');
+  const messageInput = document.getElementById('cMessage');
+  const selectPromoButtons = document.querySelectorAll('.select-promo-btn');
+
+  selectPromoButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const promoName = btn.dataset.promoName;
+      if (promoSelect && promoName) {
+        promoSelect.value = promoName;
+      }
+      if (messageInput && promoName && !messageInput.value.includes(promoName)) {
+        messageInput.value = `Me interesa cotizar: ${promoName}. `;
+      }
+      const targetForm = document.getElementById('heroDemoForm') || document.getElementById('contactPageForm');
+      targetForm?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  });
+
 });
